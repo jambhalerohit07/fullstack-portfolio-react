@@ -1,0 +1,7 @@
+# environment file
+.env
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
