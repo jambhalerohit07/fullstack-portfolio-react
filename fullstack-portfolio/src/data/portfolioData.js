@@ -145,13 +145,274 @@
 //   },
 // ];
 
-
-
-export const PROFILE = { name: 'Rohit Jambhale', initials: 'RJ', role: 'Full Stack Developer', experience: '2.5+ Years', location: 'Navi Mumbai, India', email: 'jambhalerohit07@gmail.com', phone: '+91 9922630699', github: 'https://github.com/jambhalerohit07', linkedin: 'https://linkedin.com/in/rohitjambhale', website: 'https://github.com/jambhalerohit07', availability: 'Open to Full-Time & Freelance Roles', headline: 'Designing, developing, and maintaining scalable web applications across React.js, Next.js, Node.js, Express.js, and SQL databases.', summary: 'Full Stack Developer with 2.5+ years of experience designing, developing, and maintaining scalable web applications using React.js, Next.js, Node.js, Express.js, and SQL databases. Experienced in building end-to-end solutions including frontend development, REST API design, authentication, database management, and cloud deployment. Strong expertise in developing role-based applications, payment systems, ERP solutions, and secure API integrations.', /* Optional: copy Rohit_Jambhale.pdf into public/resume.pdf and set this to '/resume.pdf' staticResumeUrl: '',*/ };
-export const INITIAL_SKILLS = [ /* Frontend*/  { id: 'react', name: 'React.js', category: 'Frontend', level: 94, core: true }, { id: 'nextjs', name: 'Next.js', category: 'Frontend', level: 88, core: true }, { id: 'javascript', name: 'JavaScript (ES6+)', category: 'Frontend', level: 92, core: true }, { id: 'typescript', name: 'TypeScript', category: 'Frontend', level: 85, core: false }, { id: 'redux-zustand', name: 'Redux Toolkit / Zustand', category: 'Frontend', level: 90, core: false }, { id: 'react-query', name: 'React Query', category: 'Frontend', level: 88, core: false }, { id: 'tailwind', name: 'Tailwind CSS', category: 'Frontend', level: 90, core: false }, { id: 'mui-bootstrap', name: 'Material UI & Bootstrap', category: 'Frontend', level: 86, core: false }, { id: 'html-css', name: 'HTML5 & CSS3', category: 'Frontend', level: 92, core: false },
- /* Backend */ { id: 'nodejs', name: 'Node.js', category: 'Backend', level: 88, core: true }, { id: 'express', name: 'Express.js', category: 'Backend', level: 87, core: false }, { id: 'rest-api', name: 'REST APIs & Axios', category: 'Backend', level: 92, core: false }, { id: 'auth-rbac', name: 'JWT Auth & RBAC', category: 'Backend', level: 90, core: false }, { id: 'redis', name: 'Redis', category: 'Backend', level: 80, core: false },
- /* Database */ { id: 'sql-mysql', name: 'SQL / MySQL', category: 'Database', level: 86, core: true }, { id: 'mongodb', name: 'MongoDB', category: 'Database', level: 84, core: true },
- /* Tools*/  { id: 'git-github', name: 'Git, GitHub & Bitbucket', category: 'Tools', level: 90, core: false }, { id: 'testing', name: 'Jest & ESLint', category: 'Tools', level: 84, core: false }, { id: 'postman-jenkins', name: 'Postman & Jenkins', category: 'Tools', level: 85, core: false },];
-export const PROJECTS = [{ id: 'employee-benefits-portal', title: 'Employee Benefits & Health Insurance Portal', category: 'Frontend', tagline: 'Role-based employee and HR/Admin platform for managing insurance policies, enrollments, and claims.', description: 'Built a data-driven employee benefits and health insurance portal with protected role-based dashboards, dynamic enrollment forms, and high-performance searchable tables synchronized with backend REST APIs.', tech: ['JavaScript', 'React.js', 'Redux Toolkit', 'Vite', 'REST APIs', 'JWT', 'React Query'], highlights: ['Integrated RESTful APIs using Axios to retrieve and update employee profiles, insurance policies, enrollment details, and claim information.', 'Built employee and HR/Admin dashboards with role-based access control (RBAC) and protected routes.', 'Developed dynamic forms with client-side validation for employee enrollment, dependent management, and benefits updates.', 'Implemented searchable, filterable, and paginated data tables for employee records, insurance policies, and claims.', 'Optimized application performance using reusable components, lazy loading, and code splitting.',], liveUrl: 'https://github.com/jambhalerohit07', repoUrl: 'https://github.com/jambhalerohit07', metrics: 'RBAC Dashboards • Lazy Loading & Code Splitting', }, { id: 'apix-verification-gateway', title: 'Apix — Verification API Gateway', category: 'Frontend', tagline: 'Real-time verification and API response dashboard built for merchant operations.', description: 'Enhanced an interactive merchant dashboard for monitoring live verification workflows and API response data, backed by reusable UI primitives and optimized rendering.', tech: ['React.js', 'Material UI', 'Tailwind CSS', 'REST APIs', 'Redux', 'Async Thunk'], highlights: ['Enhanced interactive dashboards to display real-time verification and API response data, improving visibility for merchant operations.', 'Developed reusable and scalable UI components using Material UI and Tailwind CSS for consistency and faster feature delivery.', 'Improved overall frontend performance and user experience by optimizing data rendering and minimizing unnecessary re-renders.',], liveUrl: 'https://github.com/jambhalerohit07', repoUrl: 'https://github.com/jambhalerohit07', metrics: 'Real-Time Merchant Dashboard • Optimized Rendering', },];
-export const EXPERIENCE = [{ id: 'exp-fyntune', role: 'Software Engineer', company: 'Fyntune Solutions Pvt. Ltd.', period: 'April 2026 — Present', location: 'Mumbai', summary: 'Owning frontend feature development and architecture for an employee benefits and health insurance platform using React.js and JavaScript.', achievements: ['Owned frontend feature development and architecture for an employee benefits and health insurance platform using React.js and JavaScript.', 'Designed reusable UI components and modular frontend structures to improve maintainability and consistency across application modules.', 'Integrated REST APIs using Axios and React Query to fetch, manage, and synchronize insurance policy, claims, and reporting data.', 'Implemented state management using Redux Toolkit and developed data-driven interfaces with search, filtering, and pagination.', 'Improved application reliability through centralized API error handling, loading states, and robust data handling.',], tech: ['React.js', 'JavaScript', 'Redux Toolkit', 'React Query', 'Axios', 'REST APIs'], }, { id: 'exp-inttech', role: 'Software Developer', company: 'Int Tech Solutions Pvt. Ltd.', period: 'Nov 2024 — March 2026', location: 'Mumbai', summary: 'Led frontend development for role-based React applications used across internal and client-facing fintech systems.', achievements: ['Led frontend development for role-based React applications used across internal and client-facing fintech systems.', 'Reduced API-related UI failures by 30% by implementing centralized Axios interceptors and error handling.', 'Designed scalable global state architecture using Redux Toolkit, improving state predictability and reducing data inconsistency issues by 25%.', 'Integrated 20+ REST APIs with optimized data handling and token-based authentication.',], tech: ['React.js', 'Redux Toolkit', 'Axios', 'REST APIs', 'JWT', 'RBAC'], }, { id: 'exp-commtex', role: 'Jr. Software Developer', company: 'Commtex Solutions Pvt. Ltd.', period: 'Feb 2024 — Nov 2024', location: 'Mumbai', summary: 'Developed and maintained frontend modules for ERP systems using HTML, CSS, and JavaScript.', achievements: ['Developed and maintained frontend modules using HTML, CSS, and JavaScript for ERP systems.', 'Resolved 50+ UI and functional bugs, improving application usability and stability.',], tech: ['HTML5', 'CSS3', 'JavaScript', 'ERP Systems'], },];
-export const EDUCATION = [{ degree: 'Bachelor of Engineering (Computer Engineering) — CGPA: 8.63/10', institution: 'Savitribai Phule Pune University, Pune', period: 'Aug 2020 — June 2023', details: 'CGPA: 8.63/10', }, { degree: 'Diploma in Computer Engineering — CGPA: 8.52/10', institution: 'Babasaheb Ambedkar Technological University, Lonere', period: 'Aug 2017 — June 2020', details: 'CGPA: 8.52/10', },];
+export const PROFILE = {
+    name: "Rohit Jambhale",
+    initials: "RJ",
+    role: "Full Stack Developer",
+    experience: "2.5+ Years",
+    location: "Navi Mumbai, India",
+    email: "jambhalerohit07@gmail.com",
+    phone: "+91 9922630699",
+    github: "https://github.com/jambhalerohit07",
+    linkedin: "https://www.linkedin.com/in/rohitjambhale",
+    website: "https://github.com/jambhalerohit07",
+    availability: "Open to Full-Time & Freelance Roles",
+    headline:
+        "Designing, developing, and maintaining scalable web applications across React.js, Next.js, Node.js, Express.js, and SQL databases.",
+    summary:
+        "Full Stack Developer with 2.5+ years of experience designing, developing, and maintaining scalable web applications using React.js, Next.js, Node.js, Express.js, and SQL databases. Experienced in building end-to-end solutions including frontend development, REST API design, authentication, database management, and cloud deployment. Strong expertise in developing role-based applications, payment systems, ERP solutions, and secure API integrations." /* Optional: copy Rohit_Jambhale.pdf into public/resume.pdf and set this to '/resume.pdf' staticResumeUrl: '',*/,
+};
+export const INITIAL_SKILLS = [
+  /* Frontend*/ {
+        id: "react",
+        name: "React.js",
+        category: "Frontend",
+        level: 94,
+        core: true,
+    },
+    {
+        id: "nextjs",
+        name: "Next.js",
+        category: "Frontend",
+        level: 88,
+        core: true,
+    },
+    {
+        id: "javascript",
+        name: "JavaScript (ES6+)",
+        category: "Frontend",
+        level: 92,
+        core: true,
+    },
+    {
+        id: "typescript",
+        name: "TypeScript",
+        category: "Frontend",
+        level: 85,
+        core: false,
+    },
+    {
+        id: "redux-zustand",
+        name: "Redux Toolkit / Zustand",
+        category: "Frontend",
+        level: 90,
+        core: false,
+    },
+    {
+        id: "react-query",
+        name: "React Query",
+        category: "Frontend",
+        level: 88,
+        core: false,
+    },
+    {
+        id: "tailwind",
+        name: "Tailwind CSS",
+        category: "Frontend",
+        level: 90,
+        core: false,
+    },
+    {
+        id: "mui-bootstrap",
+        name: "Material UI & Bootstrap",
+        category: "Frontend",
+        level: 86,
+        core: false,
+    },
+    {
+        id: "html-css",
+        name: "HTML5 & CSS3",
+        category: "Frontend",
+        level: 92,
+        core: false,
+    },
+  /* Backend */ {
+        id: "nodejs",
+        name: "Node.js",
+        category: "Backend",
+        level: 88,
+        core: true,
+    },
+    {
+        id: "express",
+        name: "Express.js",
+        category: "Backend",
+        level: 87,
+        core: false,
+    },
+    {
+        id: "rest-api",
+        name: "REST APIs & Axios",
+        category: "Backend",
+        level: 92,
+        core: false,
+    },
+    {
+        id: "auth-rbac",
+        name: "JWT Auth & RBAC",
+        category: "Backend",
+        level: 90,
+        core: false,
+    },
+    { id: "redis", name: "Redis", category: "Backend", level: 80, core: false },
+  /* Database */ {
+        id: "sql-mysql",
+        name: "SQL / MySQL",
+        category: "Database",
+        level: 86,
+        core: true,
+    },
+    {
+        id: "mongodb",
+        name: "MongoDB",
+        category: "Database",
+        level: 84,
+        core: true,
+    },
+  /* Tools*/ {
+        id: "git-github",
+        name: "Git, GitHub & Bitbucket",
+        category: "Tools",
+        level: 90,
+        core: false,
+    },
+    {
+        id: "testing",
+        name: "Jest & ESLint",
+        category: "Tools",
+        level: 84,
+        core: false,
+    },
+    {
+        id: "postman-jenkins",
+        name: "Postman & Jenkins",
+        category: "Tools",
+        level: 85,
+        core: false,
+    },
+];
+export const PROJECTS = [
+    {
+        id: "employee-benefits-portal",
+        title: "Employee Benefits & Health Insurance Portal",
+        category: "Frontend",
+        tagline:
+            "Role-based employee and HR/Admin platform for managing insurance policies, enrollments, and claims.",
+        description:
+            "Built a data-driven employee benefits and health insurance portal with protected role-based dashboards, dynamic enrollment forms, and high-performance searchable tables synchronized with backend REST APIs.",
+        tech: [
+            "JavaScript",
+            "React.js",
+            "Redux Toolkit",
+            "Vite",
+            "REST APIs",
+            "JWT",
+            "React Query",
+        ],
+        highlights: [
+            "Integrated RESTful APIs using Axios to retrieve and update employee profiles, insurance policies, enrollment details, and claim information.",
+            "Built employee and HR/Admin dashboards with role-based access control (RBAC) and protected routes.",
+            "Developed dynamic forms with client-side validation for employee enrollment, dependent management, and benefits updates.",
+            "Implemented searchable, filterable, and paginated data tables for employee records, insurance policies, and claims.",
+            "Optimized application performance using reusable components, lazy loading, and code splitting.",
+        ],
+        liveUrl: "https://github.com/jambhalerohit07",
+        repoUrl: "https://github.com/jambhalerohit07",
+        metrics: "RBAC Dashboards • Lazy Loading & Code Splitting",
+    },
+    {
+        id: "apix-verification-gateway",
+        title: "Apix — Verification API Gateway",
+        category: "Frontend",
+        tagline:
+            "Real-time verification and API response dashboard built for merchant operations.",
+        description:
+            "Enhanced an interactive merchant dashboard for monitoring live verification workflows and API response data, backed by reusable UI primitives and optimized rendering.",
+        tech: [
+            "React.js",
+            "Material UI",
+            "Tailwind CSS",
+            "REST APIs",
+            "Redux",
+            "Async Thunk",
+        ],
+        highlights: [
+            "Enhanced interactive dashboards to display real-time verification and API response data, improving visibility for merchant operations.",
+            "Developed reusable and scalable UI components using Material UI and Tailwind CSS for consistency and faster feature delivery.",
+            "Improved overall frontend performance and user experience by optimizing data rendering and minimizing unnecessary re-renders.",
+        ],
+        liveUrl: "https://github.com/jambhalerohit07",
+        repoUrl: "https://github.com/jambhalerohit07",
+        metrics: "Real-Time Merchant Dashboard • Optimized Rendering",
+    },
+];
+export const EXPERIENCE = [
+    {
+        id: "exp-fyntune",
+        role: "Software Engineer",
+        company: "Fyntune Solutions Pvt. Ltd.",
+        period: "April 2026 — Present",
+        location: "Mumbai",
+        summary:
+            "Owning frontend feature development and architecture for an employee benefits and health insurance platform using React.js and JavaScript.",
+        achievements: [
+            "Owned frontend feature development and architecture for an employee benefits and health insurance platform using React.js and JavaScript.",
+            "Designed reusable UI components and modular frontend structures to improve maintainability and consistency across application modules.",
+            "Integrated REST APIs using Axios and React Query to fetch, manage, and synchronize insurance policy, claims, and reporting data.",
+            "Implemented state management using Redux Toolkit and developed data-driven interfaces with search, filtering, and pagination.",
+            "Improved application reliability through centralized API error handling, loading states, and robust data handling.",
+        ],
+        tech: [
+            "React.js",
+            "JavaScript",
+            "Redux Toolkit",
+            "React Query",
+            "Axios",
+            "REST APIs",
+        ],
+    },
+    {
+        id: "exp-inttech",
+        role: "Software Developer",
+        company: "Int Tech Solutions Pvt. Ltd.",
+        period: "Nov 2024 — March 2026",
+        location: "Mumbai",
+        summary:
+            "Led frontend development for role-based React applications used across internal and client-facing fintech systems.",
+        achievements: [
+            "Led frontend development for role-based React applications used across internal and client-facing fintech systems.",
+            "Reduced API-related UI failures by 30% by implementing centralized Axios interceptors and error handling.",
+            "Designed scalable global state architecture using Redux Toolkit, improving state predictability and reducing data inconsistency issues by 25%.",
+            "Integrated 20+ REST APIs with optimized data handling and token-based authentication.",
+        ],
+        tech: ["React.js", "Redux Toolkit", "Axios", "REST APIs", "JWT", "RBAC"],
+    },
+    {
+        id: "exp-commtex",
+        role: "Jr. Software Developer",
+        company: "Commtex Solutions Pvt. Ltd.",
+        period: "Feb 2024 — Nov 2024",
+        location: "Mumbai",
+        summary:
+            "Developed and maintained frontend modules for ERP systems using HTML, CSS, and JavaScript.",
+        achievements: [
+            "Developed and maintained frontend modules using HTML, CSS, and JavaScript for ERP systems.",
+            "Resolved 50+ UI and functional bugs, improving application usability and stability.",
+        ],
+        tech: ["HTML5", "CSS3", "JavaScript", "ERP Systems"],
+    },
+];
+export const EDUCATION = [
+    {
+        degree: "Bachelor of Engineering (Computer Engineering) — CGPA: 8.63/10",
+        institution: "Savitribai Phule Pune University, Pune",
+        period: "Aug 2020 — June 2023",
+        details: "CGPA: 8.63/10",
+    },
+    {
+        degree: "Diploma in Computer Engineering — CGPA: 8.52/10",
+        institution: "Babasaheb Ambedkar Technological University, Lonere",
+        period: "Aug 2017 — June 2020",
+        details: "CGPA: 8.52/10",
+    },
+];
