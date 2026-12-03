@@ -20,9 +20,9 @@ export default function Hero({ onOpenResume, skillsCount }) {
           </div>
 
           <div className="space-y-4">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-zinc-900 dark:text-white leading-[1.1]">
+            <h1 className="text-4xl sm:text-4xl lg:text-4xl font-extrabold tracking-tight text-zinc-900 dark:text-white leading-[1.1]">
               Hi, I&apos;m{' '}
-              <span className="bg-gradient-to-r from-indigo-500 via-cyan-500 to-emerald-500 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-indigo-500 via-cyan-500 to-emerald-500 bg-clip-text text-transparent">
                 {PROFILE.name}
               </span>
             </h1>

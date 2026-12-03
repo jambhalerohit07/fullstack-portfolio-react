@@ -92,12 +92,12 @@ export default function ContactSection() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300 mb-1.5">
-                Your Name
+                Name
               </label>
               <input
                 type="text"
                 required
-                placeholder="Jane Doe"
+                placeholder="Enter Name"
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
                 className="w-full px-4 py-2.5 rounded-xl text-sm border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
@@ -110,7 +110,7 @@ export default function ContactSection() {
               <input
                 type="email"
                 required
-                placeholder="jane@company.com"
+                placeholder="Enter email address"
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
                 className="w-full px-4 py-2.5 rounded-xl text-sm border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
@@ -125,7 +125,8 @@ export default function ContactSection() {
             <textarea
               rows={4}
               required
-              placeholder="Tell me about your role or project..."
+              // placeholder="Tell me about your role or project..."
+              placeholder="Enter message..."
               value={form.message}
               onChange={(e) => setForm({ ...form, message: e.target.value })}
               className="w-full px-4 py-2.5 rounded-xl text-sm border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"
