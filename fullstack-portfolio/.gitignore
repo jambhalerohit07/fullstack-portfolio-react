@@ -9,3 +9,4 @@
 build.zip
 output/
 /dist
+node_modules/
