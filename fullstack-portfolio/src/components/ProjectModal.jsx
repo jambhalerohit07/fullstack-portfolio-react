@@ -1,5 +1,5 @@
-import { X, ExternalLink, CircleCheck } from 'lucide-react';
-import { GithubIcon } from './BrandIcons';
+import { X, ExternalLink, CircleCheck } from "lucide-react";
+import { GithubIcon } from "./BrandIcons";
 
 export default function ProjectModal({ project, onClose }) {
   if (!project) return null;
@@ -32,7 +32,9 @@ export default function ProjectModal({ project, onClose }) {
         </div>
 
         <div className="p-6 space-y-6 overflow-y-auto">
-          <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">{project.description}</p>
+          <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
+            {project.description}
+          </p>
 
           <div>
             <h4 className="text-sm font-semibold text-zinc-900 dark:text-white mb-3">
@@ -40,7 +42,10 @@ export default function ProjectModal({ project, onClose }) {
             </h4>
             <ul className="space-y-2.5">
               {project.highlights.map((item, idx) => (
-                <li key={idx} className="flex items-start gap-2.5 text-sm text-zinc-600 dark:text-zinc-300">
+                <li
+                  key={idx}
+                  className="flex items-start gap-2.5 text-sm text-zinc-600 dark:text-zinc-300"
+                >
                   <CircleCheck className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
@@ -65,7 +70,7 @@ export default function ProjectModal({ project, onClose }) {
           </div>
         </div>
 
-        <div className="p-5 border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/50 flex flex-wrap items-center justify-end gap-3">
+        {/* <div className="p-5 border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/50 flex flex-wrap items-center justify-end gap-3">
           <a
             href={project.repoUrl}
             target="_blank"
@@ -84,7 +89,7 @@ export default function ProjectModal({ project, onClose }) {
             <ExternalLink className="w-4 h-4" />
             Live Demo
           </a>
-        </div>
+        </div> */}
       </div>
     </div>
   );
